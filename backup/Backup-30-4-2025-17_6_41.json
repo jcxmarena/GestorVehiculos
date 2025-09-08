@@ -1,0 +1,114 @@
+{
+  "vehicles": [
+    {
+      "_license": "1223BHD",
+      "_brand": "Citroën",
+      "_model": "Berlingo",
+      "_price": 50,
+      "_description": "Furgoneta de tamaño pequeña con capacidad para 2 personas y 750kg de carga",
+      "_image": "./src/img/BERLINGO.PNG",
+      "_isRented": true,
+      "_payload": 750
+    },
+    {
+      "_license": "5788HXV",
+      "_brand": "Mercedes-Benz",
+      "_model": "Vito",
+      "_price": 70,
+      "_description": "Furgoneta de gran tamaño con capacidad para 3 personas y 2500kg de carga",
+      "_image": "./src/img/VITO.PNG",
+      "_isRented": true,
+      "_payload": 2500
+    },
+    {
+      "_license": "8888LLL",
+      "_brand": "Ford",
+      "_model": "Transit",
+      "_price": 65,
+      "_description": "Furgoneta de tamaño mediano con capacidad para 3 personas y 1800kg de carga",
+      "_image": "./src/img/TRANSIT.PNG",
+      "_isRented": false,
+      "_payload": 1800
+    },
+    {
+      "_license": "9999KKK",
+      "_brand": "Peugeot",
+      "_model": "4008",
+      "_price": 48,
+      "_description": "SUV con capacidad para 7 personas y 60 litros de combustible",
+      "_image": "./src/img/4008.PNG",
+      "_isRented": true,
+      "_passengers": 7
+    },
+    {
+      "_license": "7777MMM",
+      "_brand": "Dacia",
+      "_model": "Sandero",
+      "_price": 38,
+      "_description": "Turismo con capacidad para 5 personas y 40 litros de combustible",
+      "_image": "./src/img/SANDERO.PNG",
+      "_isRented": false,
+      "_passengers": 5
+    },
+    {
+      "_license": "5555GGG",
+      "_brand": "Dacia",
+      "_model": "Duster",
+      "_price": 27,
+      "_description": "SUV con capacidad para 5 personas y 50 litros de combustible",
+      "_image": "./src/img/DUSTER.PNG",
+      "_isRented": false,
+      "_passengers": 5
+    },
+    {
+      "_license": "9999DDD",
+      "_brand": "Alfa Romero",
+      "_model": "Giulia",
+      "_price": 58,
+      "_description": "Poco consumo, gran rendimiento",
+      "_image": "https://www.alfaromeo.es/content/dam/alfa/cross/giulia/white-label-update/figurini/AR-GIULIA-MY24-580X344-TRIM-HP-SPRINT.png",
+      "_isRented": false,
+      "_passengers": 5
+    }
+  ],
+  "categories": [
+    {
+      "_name": "Turismo",
+      "_description": "Vehículos para el día a día"
+    },
+    {
+      "_name": "SUV",
+      "_description": "Vehículos altos para los peores caminos"
+    },
+    {
+      "_name": "Furgoneta",
+      "_description": "Mixtas y de mercancía"
+    }
+  ],
+  "locations": [
+    {
+      "_name": "Ciudad Real",
+      "_description": "",
+      "_address": "Calle Inventada, 58",
+      "_location": ""
+    },
+    {
+      "_name": "Toledo",
+      "_description": "",
+      "_address": "Calle Crucis, 24",
+      "_location": ""
+    },
+    {
+      "_name": "Madrid",
+      "_description": "",
+      "_address": "Calle Imaginaria, 10",
+      "_location": ""
+    },
+    {
+      "_name": "Albacete",
+      "_description": "",
+      "_address": "Calle Alternativa, 35",
+      "_location": ""
+    }
+  ]
+}

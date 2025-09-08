@@ -1,0 +1,160 @@
+{
+    "vehicles": {
+        "van": [
+            {
+                "brand": "Citroën",
+                "model": "Berlingo",
+                "license": "1223BHD",
+                "price": 50,
+                "payload": 750,
+                "image": "./src/img/BERLINGO.PNG",
+                "description": "Furgoneta de tamaño pequeña con capacidad para 2 personas y 750kg de carga",
+                "location": "Ciudad Real",
+                "category": [
+                    "Furgoneta",
+                    "Turismo"
+                ]
+            },
+            {
+                "brand": "Mercedes-Benz",
+                "model": "Vito",
+                "license": "5788HXV",
+                "price": 70,
+                "payload": 2500,
+                "image": "./src/img/VITO.PNG",
+                "description": "Furgoneta de gran tamaño con capacidad para 3 personas y 2500kg de carga",
+                "location": "Ciudad Real",
+                "category": [
+                    "Furgoneta",
+                    "Turismo"
+                ]
+            },
+            {
+                "brand": "Ford",
+                "model": "Transit",
+                "license": "8888LLL",
+                "price": 65,
+                "payload": 1800,
+                "image": "./src/img/TRANSIT.PNG",
+                "description": "Furgoneta de tamaño mediano con capacidad para 3 personas y 1800kg de carga",
+                "location": "Madrid",
+                "category": [
+                    "SUV",
+                    "Furgoneta"
+                ]
+            }
+        ],
+        "car": [
+            {
+                "brand": "Peugeot",
+                "model": "4008",
+                "license": "9999KKK",
+                "price": 48,
+                "passengers": 7,
+                "image": "./src/img/4008.PNG",
+                "description": "SUV con capacidad para 7 personas y 60 litros de combustible",
+                "location": "Toledo",
+                "category": [
+                    "Turismo",
+                    "SUV"
+                ]
+            },
+            {
+                "brand": "Dacia",
+                "model": "Sandero",
+                "license": "7777MMM",
+                "price": 38,
+                "passengers": 5,
+                "image": "./src/img/SANDERO.PNG",
+                "description": "Turismo con capacidad para 5 personas y 40 litros de combustible",
+                "location": "Madrid",
+                "category": [
+                    "SUV",
+                    "Furgoneta"
+                ]
+            },
+            {
+                "brand": "Dacia",
+                "model": "Duster",
+                "license": "5555GGG",
+                "price": 27,
+                "passengers": 5,
+                "image": "./src/img/DUSTER.PNG",
+                "description": "SUV con capacidad para 5 personas y 50 litros de combustible",
+                "location": "Albacete",
+                "category": [
+                    "Turismo",
+                    "SUV"
+                ]
+            }
+        ]
+    },
+    "categories": [
+        {
+            "name": "Turismo",
+            "description": "Vehículos para el día a día"
+        },
+        {
+            "name": "SUV",
+            "description": "Vehículos altos para los peores caminos"
+        },
+        {
+            "name": "Furgoneta",
+            "description": "Mixtas y de mercancía"
+        }
+    ],
+    "locations": [
+        {
+            "name": "Ciudad Real",
+            "address": "Avenida Isaac Peral, 112",
+            "location": [
+                "38.988797",
+                "-3.906175"
+            ]
+        },
+        {
+            "name": "Toledo",
+            "address": "Avenida de Carlos III, 16",
+            "location": [
+                "39.864540",
+                "-4.033343"
+            ]
+        },
+        {
+            "name": "Madrid",
+            "address": "Calle Imaginaria, 10",
+            "location": [
+                "40.385605",
+                "-3.672652"
+            ]
+        },
+        {
+            "name": "Albacete",
+            "address": "Calle Alternativa, 35",
+            "location": [
+                "38.980259",
+                "-1.847070"
+            ]
+        }
+    ],
+    "customers": [
+        {
+            "id": "71367532G",
+            "name": "Artemia López Gallego",
+            "rentedVehicle": "1223BHD",
+            "rentDate": "2025/04/03"
+        },
+        {
+            "id": "11111111A",
+            "name": "Hugo González Ruiz",
+            "rentedVehicle": "5788HXV",
+            "rentDate": "2025/02/10"
+        },
+        {
+            "id": "22222222L",
+            "name": "Sacramento Fernández Medina",
+            "rentedVehicle": "9999KKK",
+            "rentDate": "2025/02/02"
+        }
+    ]
+}

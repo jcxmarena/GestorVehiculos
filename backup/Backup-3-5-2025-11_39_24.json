@@ -1,0 +1,116 @@
+{
+  "vehicles": [
+    {
+      "_license": "1223BHD",
+      "_brand": "Citroën",
+      "_model": "Berlingo",
+      "_price": 50,
+      "_description": "Furgoneta de tamaño pequeña con capacidad para 2 personas y 750kg de carga",
+      "_image": "./src/img/BERLINGO.PNG",
+      "_isRented": true,
+      "_payload": 750
+    },
+    {
+      "_license": "5788HXV",
+      "_brand": "Mercedes-Benz",
+      "_model": "Vito",
+      "_price": 70,
+      "_description": "Furgoneta de gran tamaño con capacidad para 3 personas y 2500kg de carga",
+      "_image": "./src/img/VITO.PNG",
+      "_isRented": true,
+      "_payload": 2500
+    },
+    {
+      "_license": "8888LLL",
+      "_brand": "Ford",
+      "_model": "Transit",
+      "_price": 65,
+      "_description": "Furgoneta de tamaño mediano con capacidad para 3 personas y 1800kg de carga",
+      "_image": "./src/img/TRANSIT.PNG",
+      "_isRented": false,
+      "_payload": 1800
+    },
+    {
+      "_license": "9999KKK",
+      "_brand": "Peugeot",
+      "_model": "4008",
+      "_price": 48,
+      "_description": "SUV con capacidad para 7 personas y 60 litros de combustible",
+      "_image": "./src/img/4008.PNG",
+      "_isRented": true,
+      "_passengers": 7
+    },
+    {
+      "_license": "7777MMM",
+      "_brand": "Dacia",
+      "_model": "Sandero",
+      "_price": 38,
+      "_description": "Turismo con capacidad para 5 personas y 40 litros de combustible",
+      "_image": "./src/img/SANDERO.PNG",
+      "_isRented": false,
+      "_passengers": 5
+    },
+    {
+      "_license": "5555GGG",
+      "_brand": "Dacia",
+      "_model": "Duster",
+      "_price": 27,
+      "_description": "SUV con capacidad para 5 personas y 50 litros de combustible",
+      "_image": "./src/img/DUSTER.PNG",
+      "_isRented": false,
+      "_passengers": 5
+    }
+  ],
+  "categories": [
+    {
+      "_name": "Turismo",
+      "_description": "Vehículos para el día a día"
+    },
+    {
+      "_name": "SUV",
+      "_description": "Vehículos altos para los peores caminos"
+    },
+    {
+      "_name": "Furgoneta",
+      "_description": "Mixtas y de mercancía"
+    }
+  ],
+  "locations": [
+    {
+      "_name": "Ciudad Real",
+      "_description": "",
+      "_address": "Avenida Isaac Peral, 112",
+      "_location": {
+        "_latitude": "38.988797",
+        "_longitude": "-3.906175"
+      }
+    },
+    {
+      "_name": "Toledo",
+      "_description": "",
+      "_address": "Avenida de Carlos III, 16",
+      "_location": {
+        "_latitude": "39.864540",
+        "_longitude": "-4.033343"
+      }
+    },
+    {
+      "_name": "Madrid",
+      "_description": "",
+      "_address": "Calle Imaginaria, 10",
+      "_location": {
+        "_latitude": "40.385605",
+        "_longitude": "-3.672652"
+      }
+    },
+    {
+      "_name": "Albacete",
+      "_description": "",
+      "_address": "Calle Alternativa, 35",
+      "_location": {
+        "_latitude": "38.980259",
+        "_longitude": "-1.847070"
+      }
+    }
+  ]
+}

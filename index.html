@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Alquiler de Vehículos</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700" rel="stylesheet" />
+
+    <!-- Animate CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <!-- Estilos locales -->
+    <link rel="stylesheet" href="./src/css/style.css" type="text/css" />
+
+    <!-- Mapa -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css"
+        integrity="sha512-xodZBNTC5n17Xt2atTPuE1HxjVMSvLVW9ocqUKLsCC5CXdbqCmblAshOMAS6/keqq/sMZMZ19scR4PsZChSR7A=="
+        crossorigin="" />
+</head>
+
+<body>
+    <header>
+        <!-- Logo y título-->
+        <a class="navbar-brand" href="#">
+            <h1 class="display-2 text-center"><img id="logo" src="./src/img/logo.jpg" height="18em" width="auto"
+                    alt="Logo" />GESTIÓN DE ALQUILER DE VEHÍCULOS</h1>
+        </a>
+
+        <!--Barra de navegación-->
+        <nav class="navbar navbar-expand-xxl navbar-dark bg-dark">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarResponsive" aria-controls="navbarSupportedContent" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <!-- Lista de enlaces -->
+                    <ul class="navbar-nav" id="navList">
+                        <li class="nav-item"><a id="init" class="nav-link" href="#">Inicio</a></li>
+                        <!-- Desplegable de categorías -->
+                        <li class="nav-item dropdown" id="categoriesNav">
+                            <a class="nav-link dropdown-toggle" href="#" id="navCats" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Categorías</a>
+                            <ul class="dropdown-menu" id="category-list-menu">
+                                <!-- Aquí se insertarán dinámicamente las categorías -->
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown" id="locationsNav">
+                            <a class="nav-link dropdown-toggle" href="#" id="navLocs" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Localizaciones</a>
+                            <ul class="dropdown-menu" id="location-list-menu">
+                                <!-- Aquí se insertarán dinámicamente las localizaciones -->
+                            </ul>
+                        </li>
+
+
+
+                        <li class="nav-item"><a id="closeWindows" class="nav-link" href="#">Cerrar Ventanas</a></li>
+                        <!-- <li class="nav-item"><a id="searcher" class="nav-link" href="#">Buscador</a></li> -->
+
+
+
+                        <!-- Esta parte sólo se mostrará si es un usuario registrado -->
+
+                        <!-- <li class="nav-item dropdown" id="adminNav">
+                            <a class="nav-link dropdown-toggle" href="#" id="navAdmin" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Administración</a>
+                            <ul class="dropdown-menu" id="administration-list-menu">
+                                <li><a data-option="addVehicle" class="dropdown-item" href="#form-add-vehicle">Añadir
+                                        vehículo</a></li>
+                                <li><a data-option="removeVehicle" class="dropdown-item"
+                                        href="#form-remove-vehicle">Eliminar vehículo</a></li>
+                                <li><a data-option="addLocation" class="dropdown-item" href="#form-add-location">Añadir
+                                        localización</a></li>
+                                <li><a data-option="removeLocation" class="dropdown-item"
+                                        href="#form-remove-location">Borrar localización</a></li>
+                                <li><a data-option="addCategory" class="dropdown-item" href="#form-add-category">Añadir
+                                        categoría</a></li>
+                                <li><a data-option="removeCategory" class="dropdown-item"
+                                        href="#form-remove-category">Borrar categoría</a></li>
+                                <li><a data-option="assignCategory" class="dropdown-item"
+                                        href="#form-assign-category">Asignar/desasignar categoría</a></li> 
+                            </ul> 
+                        </li> -->
+
+                        <!-- <li class="nav-item" id="favoritesNav">
+                            <a id="favorites" class="nav-link" href="#">Favoritos</a>
+                        </li> -->
+
+
+                    </ul>
+                </div>
+                <div id="userArea"
+                    class="my-1 col-lg-2 header-nav-utilities d-inline-flex align-items-center justify-content-lg-end">
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Contenido principal que se crea dinámicamente -->
+    </main>
+
+    <footer class="bg-dark bg-gradient text-white">
+        <div class="footer-top container text-center fw-bold">
+            Artemia López Gallego
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS con Popper incluido -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script Manager -->
+    <script type="module" src="./src/js/RentalManager.js"></script>
+
+    <!-- Mapas -->
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"
+        integrity="sha512-XQoYMqMTK8LvdxXYG3nZ448hOEQiglfqkJs1NOQV44cWnUrBc8PkAOcXy20w0vlaXaVUearIOBhiXZ5V3ynxwA=="
+        crossorigin=""></script>
+</body>
+
+</html>
